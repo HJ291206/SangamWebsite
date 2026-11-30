@@ -1,0 +1,5 @@
+:root { --font-display: "Fraunces", Georgia, serif; --font-body: "Inter", system-ui, sans-serif; --font-hindi: "Tiro Devanagari Hindi", serif; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); }
+.font-display { font-family: var(--font-display); }
+.font-hindi { font-family: var(--font-hindi); }

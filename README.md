@@ -1,10 +1,18 @@
+# Sangam Club Website
 
-  # Sangam Club Website Wireframe
+Website of Sangam, the Uttar Pradesh culture club of VIT Chennai.
 
-  This is a code bundle for Sangam Club Website Wireframe. The original project is available at https://floral-relink-60303837.figma.site
-  ## Running the code
+- Pages: Home, About, Events, Gallery, Contact
+- Stack: Vite, React, Tailwind CSS
+- Content lives in `src/data/site.ts` (events, stats, gallery, contact details)
 
-  Run `npm i` to install the dependencies.
+## Run locally
 
-  Run `npm run dev` to start the development server.
-  
+```
+npm i
+npm run dev
+```
+
+## Deploy
+
+`npm run build` writes the site to `docs/`, which GitHub Pages serves from the `main` branch.
